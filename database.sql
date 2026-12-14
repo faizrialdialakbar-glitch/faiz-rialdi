@@ -1,0 +1,8 @@
+CREATE DATABASE IF NOT EXISTS dbakademik;
+USE dbakademik;
+
+CREATE TABLE mahasiswa (
+  nim VARCHAR(15) PRIMARY KEY,
+  nama VARCHAR(50) NOT NULL,
+  jurusan VARCHAR(50) NOT NULL
+);
